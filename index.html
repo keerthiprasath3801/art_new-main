@@ -1,0 +1,382 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Artem Clava India - Luxury Art for Inspired Living</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@3/dist/email.min.js"></script>
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <div class="container header-container">
+            <a href="#" class="logo">ARTEM <span>CLAVA</span></a>
+            <button class="mobile-menu-btn" aria-label="Toggle menu">
+                <i class="fas fa-bars"></i>
+            </button>
+            <nav>
+                <ul>
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#services">Services</a></li>
+                    <li><a href="#courses">Courses</a></li>
+                    <li><a href="#community">Community</a></li>
+                    <li><a href="#future">Future</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section with Blending Image -->
+    <section class="hero" id="home">
+        <div class="hero-background">
+            <div class="background-image"></div>
+            <div class="blending-image"></div>
+            <div class="background-overlay"></div>
+        </div>
+        <div class="container">
+            <h1 class="hero-title">Luxury Art for Inspired Living</h1>
+            <p class="hero-subtitle">Welcome to Artem Clava India — a creative house where art, design, and craftsmanship converge to redefine modern interiors and artistic education.</p>
+            <a href="#about" class="btn">Discover More</a>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about">
+        <div class="container">
+            <div class="about-content">
+                <div class="about-text">
+                    <h2>About Artem Clava</h2>
+                    <p>From handcrafted wall murals that replace wallpapers with timeless beauty, to our Fine Arts and Digital Art Academy shaping the next generation of artists, Artem Clava stands at the intersection of luxury and accessibility.</p>
+                    <p>We transform blank walls into stories, nurture creative minds into professionals, and create meaningful art experiences that connect emotion, space, and imagination.</p>
+                    <p>At Artem Clava, every brushstroke has purpose — and every creation carries a soul.</p>
+                </div>
+                <div class="about-image">
+                    <img src="./assets/beast.jpg" alt="Art Studio">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" style="background-color: #f5f5f5;">
+        <div class="container">
+            <div class="section-title">
+                <h2>Our Services</h2>
+            </div>
+            <div class="services-grid">
+                <!-- Wall Mural Domain -->
+                <div class="service-card">
+                    <div class="service-image">
+                        <img src="./assets/wall_mural.jpg" alt="Wall Mural">
+                    </div>
+                    <div class="service-content">
+                        <h3>Wall Mural Domain</h3>
+                        <p>We transform plain walls into timeless artistic statements. Each mural is thoughtfully designed to enhance the character of the space. Our work blends creativity, craftsmanship, and architectural harmony to create lasting visual impact.</p>
+                        <p><strong>Our Expertise Includes:</strong></p>
+                        <ul>
+                            <li>Hand-Painted Wall Murals</li>
+                            <li>Fresco Murals</li>
+                            <li>Premium Canvas Paintings</li>
+                            <li>Tile Paintings</li>
+                            <li>Concept-Based Interior Murals</li>
+                            <li>Restaurant, Café & Corporate Murals</li>
+                            <li>Heritage & Cultural Theme Murals</li>
+                        </ul>
+                        <p><strong>Upcoming Additions:</strong> GRC Murals & Sculptural Wall Art</p>
+                        <blockquote>"We don't decorate walls. We create stories that live on them."</blockquote>
+                    </div>
+                </div>
+
+                <!-- Art Therapy -->
+                <div class="service-card">
+                    <div class="service-image">
+                        <img src="./assets/theraphy.jpg" alt="Art Therapy">
+                    </div>
+                    <div class="service-content">
+                        <h3>Art Therapy & Counseling</h3>
+                        <p>At Artem Clava, we believe that art is a language of healing. Our Art Therapy Course combines the science of psychology with the soul of creativity.</p>
+                        <p><strong>Program Modules:</strong></p>
+                        <ul>
+                            <li>Fundamentals of Art Therapy</li>
+                            <li>Colour Psychology & Emotion</li>
+                            <li>Expressive and Therapeutic Art Techniques</li>
+                            <li>Case Studies & Client Approaches</li>
+                            <li>Art as a Counseling Tool</li>
+                            <li>Certification in Art Therapy Practice</li>
+                        </ul>
+                        <a href="#contact" class="btn btn-outline">Learn More</a>
+                    </div>
+                </div>
+
+                <!-- Teacher Training -->
+                <div class="service-card">
+                    <div class="service-image">
+                        <img src="./assets/class.jpg" alt="Teacher Training">
+                    </div>
+                    <div class="service-content">
+                        <h3>Art Teacher Training Program</h3>
+                        <p>Designed for those who aspire to teach art professionally and inspire the next generation of creatives.</p>
+                        <p><strong>Program Highlights:</strong></p>
+                        <ul>
+                            <li>Training in Minimum 3 Art Mediums</li>
+                            <li>Teaching Methodologies & Student Psychology</li>
+                            <li>Lesson Planning & Evaluation Techniques</li>
+                            <li>Classroom Practice Sessions</li>
+                            <li>Final Assessment & Certification</li>
+                        </ul>
+                        <a href="#contact" class="btn btn-outline">Enquire Now</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Courses Section -->
+    <section id="courses">
+        <div class="container">
+            <div class="section-title">
+                <h2>Our Courses</h2>
+            </div>
+            <div class="courses-tabs">
+                <button class="tab-btn active" data-tab="fine-arts">Fine Arts</button>
+                <button class="tab-btn" data-tab="digital-arts">Digital Arts</button>
+            </div>
+            
+            <div class="tab-content active" id="fine-arts">
+                <div class="course-list">
+                    <div class="course-item">
+                        <h4>Watercolor Painting</h4>
+                        <p>Master the fluid and transparent nature of watercolors.</p>
+                    </div>
+                    <div class="course-item">
+                        <h4>Acrylic Painting</h4>
+                        <p>Learn versatile techniques with fast-drying acrylic paints.</p>
+                    </div>
+                    <div class="course-item">
+                        <h4>Oil Painting</h4>
+                        <p>Explore the rich textures and blending of oil colors.</p>
+                    </div>
+                    <div class="course-item">
+                        <h4>Pencil Shading</h4>
+                        <p>Develop skills in creating depth and dimension with pencils.</p>
+                    </div>
+                    <div class="course-item">
+                        <h4>Oil Pastel Art</h4>
+                        <p>Create vibrant artworks with the unique texture of oil pastels.</p>
+                    </div>
+                    <div class="course-item">
+                        <h4>Charcoal & Sketching</h4>
+                        <p>Master the dramatic effects of charcoal and sketching techniques.</p>
+                    </div>
+                    <div class="course-item">
+                        <h4>Colour Theory & Composition</h4>
+                        <p>Understand the principles of color harmony and visual balance.</p>
+                    </div>
+                    <div class="course-item">
+                        <h4>Mixed Media Art</h4>
+                        <p>Combine various materials and techniques for unique creations.</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="tab-content" id="digital-arts">
+                <div class="course-list">
+                    <div class="course-item">
+                        <h4>Procreate (Basic to Advanced)</h4>
+                        <p>Master digital painting on iPad with Procreate.</p>
+                    </div>
+                    <div class="course-item">
+                        <h4>Digital Illustration & Painting</h4>
+                        <p>Create stunning digital artworks from concept to completion.</p>
+                    </div>
+                    <div class="course-item">
+                        <h4>Character Design</h4>
+                        <p>Develop unique and compelling characters for various media.</p>
+                    </div>
+                    <div class="course-item">
+                        <h4>Concept Art for Games & Media</h4>
+                        <p>Create visual representations for games, films, and animation.</p>
+                    </div>
+                    <div class="course-item">
+                        <h4>Portfolio Building & Branding</h4>
+                        <p>Learn to present your work professionally and build your brand.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Community Section -->
+    <section id="community" style="background-color: #f5f5f5;">
+        <div class="container">
+            <div class="community-content">
+                <div class="community-text">
+                    <h2>Artesa - The Artist Community</h2>
+                    <p>Artesa is our exclusive community for artists, creators, and visionaries — a digital and physical space where art meets opportunity.</p>
+                    <p><strong>Artesa Offers:</strong></p>
+                    <ul>
+                        <li>Artist Networking & Collaboration</li>
+                        <li>Art Talks & Webinars with Experts</li>
+                        <li>Creative Challenges & Skill Growth Programs</li>
+                        <li>Community Exhibitions & Art Fairs</li>
+                        <li>Mentorship & Portfolio Reviews</li>
+                    </ul>
+                    <a href="#contact" class="btn">Join Artesa</a>
+                </div>
+                <div class="community-image">
+                    <img src="./assets/arteasa.jpg" alt="Artist Community">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Future Section -->
+    <section id="future">
+        <div class="container">
+            <div class="section-title">
+                <h2>Our Future Endeavours</h2>
+            </div>
+            <div class="future-grid">
+                <div class="future-item">
+                    <div class="future-icon">
+                        <i class="fas fa-palette"></i>
+                    </div>
+                    <h3>GRC Murals & Sculptures</h3>
+                    <p>Expansion into GRC Murals & Architectural Sculptures for enhanced artistic expression.</p>
+                </div>
+                <div class="future-item">
+                    <div class="future-icon">
+                        <i class="fas fa-globe"></i>
+                    </div>
+                    <h3>Online Art School</h3>
+                    <p>Launch of Artem Clava Online Art School with global access to our courses.</p>
+                </div>
+                <div class="future-item">
+                    <div class="future-icon">
+                        <i class="fas fa-handshake"></i>
+                    </div>
+                    <h3>International Collaborations</h3>
+                    <p>International Collaborations & Art Residency Programs for global artistic exchange.</p>
+                </div>
+                <div class="future-item">
+                    <div class="future-icon">
+                        <i class="fas fa-users"></i>
+                    </div>
+                    <h3>Artisan Development</h3>
+                    <p>Artisan Development Initiatives under Artesa to nurture emerging talent.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" style="background-color: #f5f5f5;">
+        <div class="container">
+            <div class="section-title">
+                <h2>Contact Us</h2>
+            </div>
+            <div class="contact-container">
+                <div class="contact-info">
+                    <h3>Get In Touch</h3>
+                    <p>We'd love to hear from you. Whether you're interested in our services, courses, or just want to learn more about Artem Clava, feel free to reach out.</p>
+                    
+                    <div class="contact-details">
+                        <p><i class="fas fa-map-marker-alt"></i> Chennai, Tamil Nadu, India</p>
+                        <p><i class="fas fa-envelope"></i>  Hr@artemclava.in</p>
+                        <p><i class="fas fa-globe"></i> www.artemclava.in</p>
+                        <p><i class="fab fa-instagram"></i> @artemclava.india</p>
+                    </div>
+                </div>
+                
+                <div class="contact-form">
+                    <form id="contact-form">
+                        <div class="form-group">
+                            <input type="text" name="user_name" placeholder="Your Name" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="email" name="user_email" placeholder="Your Email" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="tel" name="user_phone" placeholder="Your Phone">
+                        </div>
+                        <div class="form-group">
+                            <select name="service" required>
+                                <option value="">Select Service</option>
+                                <option value="wall-murals">Wall Murals</option>
+                                <option value="fine-arts">Fine Arts Courses</option>
+                                <option value="digital-arts">Digital Arts Courses</option>
+                                <option value="art-therapy">Art Therapy</option>
+                                <option value="teacher-training">Teacher Training</option>
+                                <option value="artesa">Artesa Community</option>
+                                <option value="other">Other</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <textarea name="message" placeholder="Your Message" rows="5" required></textarea>
+                        </div>
+                        <button type="submit" class="btn-submit">Send Message</button>
+                    </form>
+                    <div id="formResponse" class="form-response"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-column">
+                    <h3>Artem Clava</h3>
+                    <p>Luxury Art for Inspired Living. A creative house where art, design, and craftsmanship converge to redefine modern interiors and artistic education.</p>
+                    <div class="social-links">
+                        <a href="https://www.instagram.com/artemclava.india?igsh=dWZoMGkxYjNoemox" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                        <a href="https://www.linkedin.com/company/artem-calva/" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                    </div>
+                </div>
+                
+                <div class="footer-column">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#about">About</a></li>
+                        <li><a href="#services">Services</a></li>
+                        <li><a href="#courses">Courses</a></li>
+                        <li><a href="#community">Community</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-column">
+                    <h3>Our Services</h3>
+                    <ul>
+                        <li><a href="#services">Wall Murals</a></li>
+                        <li><a href="#services">Fine Arts Academy</a></li>
+                        <li><a href="#services">Digital Arts Academy</a></li>
+                        <li><a href="#services">Art Therapy</a></li>
+                        <li><a href="#services">Teacher Training</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-column">
+                    <h3>Contact Info</h3>
+                    <ul>
+                        <li><i class="fas fa-map-marker-alt"></i> Chennai, Tamil Nadu</li>
+                        <li><i class="fas fa-envelope"></i> info@artemclava.in</li>
+                        <li><i class="fas fa-phone"></i> +91 98765 43210</li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="copyright">
+                <p>&copy; 2026 Artem Clava India. All Rights Reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
